@@ -1,0 +1,9 @@
+{
+  "packageDirectories": [
+    { "path": "demos/01-lead-upsert-retry/force-app", "default": true }
+  ],
+  "name": "salesforce-post-labs",
+  "namespace": "",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "68.0"
+}

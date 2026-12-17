@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Access to the Request Key field on Lead. Used by demo 01 of salesforce-post-labs.</description>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Lead.Request_Key__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <label>Lead Upsert Retry Demo</label>
+    <objectPermissions>
+        <allowCreate>true</allowCreate>
+        <allowDelete>true</allowDelete>
+        <allowEdit>true</allowEdit>
+        <allowRead>true</allowRead>
+        <modifyAllRecords>false</modifyAllRecords>
+        <object>Lead</object>
+        <viewAllRecords>false</viewAllRecords>
+    </objectPermissions>
+</PermissionSet>

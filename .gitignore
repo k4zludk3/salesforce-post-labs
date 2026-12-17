@@ -1,0 +1,22 @@
+# Salesforce CLI data and login files
+.sf/
+.sfdx/
+*auth*.json
+*authurl*
+*.key
+*.pem
+*.crt
+
+# Secrets
+.env
+.env.*
+
+# Raw answers from the org (they have record Ids). Never publish
+.local/
+
+# Tools
+node_modules/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
